@@ -1,9 +1,8 @@
 
 <NewsList>
 <NewsEntry>
-            <date>08.12.2026</date>
-            <text>
-<color=yellow>Update 5.1.0</color>
+    <date>08.12.2026</date>
+    <text><![CDATA[<color=yellow>Update 5.1.0</color>
 • Characters and Customization
   • Updated both character models and expanded the selection of appearance styles.
   • Added opacity to the character color picker and support for hex colors with transparency.
@@ -39,14 +38,9 @@
   • Fixed visual issues with glass colors, reflections, and shading flicker.
   • Fixed character jitter on contact and stabilized the desktop first-person camera. The mouse wheel no longer moves it.
   • Removing clothing now frees up hidden clothing slots.
-  • Fixed nickname spacing at different text quality settings and restored the full-height profile background fade.
-            </text>
-        <imgUrl>
-https://i.imgur.com/rHjoSpM.jpeg
-            </imgUrl>
-            <link>
-https://pastelink.net/4b5zqhvf            
-            </link>
+  • Fixed nickname spacing at different text quality settings and restored the full-height profile background fade.]]></text>
+    <imgUrl>https://i.imgur.com/rHjoSpM.jpeg</imgUrl>
+    <link>https://pastelink.net/4b5zqhvf</link>
 </NewsEntry>
 <NewsEntry>
             <date>29.11.2026</date>
