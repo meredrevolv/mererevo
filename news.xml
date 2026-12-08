@@ -3,7 +3,6 @@
 <NewsEntry>
             <date>08.12.2026</date>
             <text>
-                        <![CDATA[
 <color=yellow>Update 5.1.0</color>
 • Characters and Customization
   • Updated both character models and expanded the selection of appearance styles.
@@ -42,7 +41,6 @@
   • Removing clothing now frees up hidden clothing slots.
   • Fixed nickname spacing at different text quality settings and restored the full-height profile background fade.
             </text>
-            <![CDATA[
         <imgUrl>
 https://i.imgur.com/rHjoSpM.jpeg
             </imgUrl>
