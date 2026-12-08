@@ -30,7 +30,7 @@
   • Added DJ lights, glow cubes, club lasers, and volumetric lighting. Club lights can now react to the room's media player.
   • Restored weather skies and reflections across worlds.
   • The location list prioritizes your own world and shows the price of moving a room up. The list also stays open when you dismiss a join confirmation.
-  • Tidied the World Editor toolbar and categories and hid private items from the public catalog.
+  • Tidied the World Editor toolbar and categories.
   • Improved station switching and TV playback.
 • Bug Fixes
   • Fixed a crash when repeatedly loading a large world in the World Editor.
