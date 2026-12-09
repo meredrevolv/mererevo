@@ -4,41 +4,41 @@
     <date>08.12.2026</date>
     <text><![CDATA[<color=yellow>Update 5.1.0</color>
 • Characters and Customization
-  • Updated both character models and expanded the selection of appearance styles.
-  • Added opacity to the character color picker and support for hex colors with transparency.
-  • Updated breast movement and restored the character editor's original lighting.
-  • Character presets now export as .mav files. Older .dat presets can still be imported, with improved matching for faces, styles, and clothing.
+⠀⠀• Updated both character models and expanded the selection of appearance styles.
+⠀⠀• Added opacity to the character color picker and support for hex colors with transparency.
+⠀⠀• Updated breast movement and restored the character editor's original lighting.
+⠀⠀• Character presets now export as .mav files. Older .dat presets can still be imported, with improved matching for faces, styles, and clothing.
 • Voices, Poses, and Effects
-  • Choose and preview your character's voice, and adjust moan frequency and pitch.
-  • Updated pose sounds to better match the action, animation speed, and each partner's role.
-  • Added synchronized wet skin for both character models, with Wet and Clean actions in the Clothes window.
-  • Added fluid effects with droplets and marks that stay on the body. The new effect defaults to your group, and you can change this in Graphics settings.
-  • Added automatic partner acceptance at glory holes, with an optional gender filter.
-  • Updated the animation speed controls and the layout of the Cum and Moan buttons.
+⠀⠀• Choose and preview your character's voice, and adjust moan frequency and pitch.
+⠀⠀• Updated pose sounds to better match the action, animation speed, and each partner's role.
+⠀⠀• Added synchronized wet skin for both character models, with Wet and Clean actions in the Clothes window.
+⠀⠀• Added fluid effects with droplets and marks that stay on the body. The new effect defaults to your group, and you can change this in Graphics settings.
+⠀⠀• Added automatic partner acceptance at glory holes, with an optional gender filter.
+⠀⠀• Updated the animation speed controls and the layout of the Cum and Moan buttons.
 • Chat, Profiles, and Interface
-  • Added gothic and mood nickname styles. You can open tickets directly from locked styles.
-  • Resetting your nickname style now updates the draft without changing your saved style.
-  • Chat remains readable during disconnects, and private conversations stay open when you reconnect with the same character.
-  • Replying from a player menu now puts the cursor in chat. The Ignore action is hidden for friends.
-  • Improved chat wrapping, unread highlighting, and older chat colors. Typing indicators no longer resize private tabs.
-  • Escape closes the top window before opening the game menu. Invites and character menus are easier to reach when windows overlap.
-  • The interface can scale up to 160%. Display mode, resolution, and UI scale changes revert unless you confirm them.
-  • Clarified display mode names and improved menu and character card positioning at different UI scales.
-  • Adjusted the Clothes window layout, centered inventory items and the empty-state message, and renamed the quick actions.
-  • Added a Donate window to the game menu.
+⠀⠀• Added gothic and mood nickname styles. You can open tickets directly from locked styles.
+⠀⠀• Resetting your nickname style now updates the draft without changing your saved style.
+⠀⠀• Chat remains readable during disconnects, and private conversations stay open when you reconnect with the same character.
+⠀⠀• Replying from a player menu now puts the cursor in chat. The Ignore action is hidden for friends.
+⠀⠀• Improved chat wrapping, unread highlighting, and older chat colors. Typing indicators no longer resize private tabs.
+⠀⠀• Escape closes the top window before opening the game menu. Invites and character menus are easier to reach when windows overlap.
+⠀⠀• The interface can scale up to 160%. Display mode, resolution, and UI scale changes revert unless you confirm them.
+⠀⠀• Clarified display mode names and improved menu and character card positioning at different UI scales.
+⠀⠀• Adjusted the Clothes window layout, centered inventory items and the empty-state message, and renamed the quick actions.
+⠀⠀• Added a Donate window to the game menu.
 • Worlds, Lighting, and Media
-  • Added DJ lights, glow cubes, club lasers, and volumetric lighting. Club lights can now react to the room's media player.
-  • Restored weather skies and reflections across worlds.
-  • The location list prioritizes your own world and shows the price of moving a room up. The list also stays open when you dismiss a join confirmation.
-  • Tidied the World Editor toolbar and categories.
-  • Improved station switching and TV playback.
+⠀⠀• Added DJ lights, glow cubes, club lasers, and volumetric lighting. Club lights can now react to the room's media player.
+⠀⠀• Restored weather skies and reflections across worlds.
+⠀⠀• The location list prioritizes your own world and shows the price of moving a room up. The list also stays open when you dismiss a join confirmation.
+⠀⠀• Tidied the World Editor toolbar and categories.
+⠀⠀• Improved station switching and TV playback.
 • Bug Fixes
-  • Fixed a crash when repeatedly loading a large world in the World Editor.
-  • Duplicated world objects now keep their color and material, and palette edits apply consistently.
-  • Fixed visual issues with glass colors, reflections, and shading flicker.
-  • Fixed character jitter on contact and stabilized the desktop first-person camera. The mouse wheel no longer moves it.
-  • Removing clothing now frees up hidden clothing slots.
-  • Fixed nickname spacing at different text quality settings and restored the full-height profile background fade.]]></text>
+⠀⠀• Fixed a crash when repeatedly loading a large world in the World Editor.
+⠀⠀• Duplicated world objects now keep their color and material, and palette edits apply consistently.
+⠀⠀• Fixed visual issues with glass colors, reflections, and shading flicker.
+⠀⠀• Fixed character jitter on contact and stabilized the desktop first-person camera. The mouse wheel no longer moves it.
+⠀⠀• Removing clothing now frees up hidden clothing slots.
+⠀⠀• Fixed nickname spacing at different text quality settings and restored the full-height profile background fade.]]></text>
     <imgUrl>https://i.imgur.com/rHjoSpM.jpeg</imgUrl>
     <link>https://pastelink.net/4b5zqhvf</link>
 </NewsEntry>
