@@ -1,5 +1,14 @@
 
 <NewsList>
+<NewsEntry>
+    <date>29.12.2026</date>
+    <text><![CDATA[<color=yellow>Important Notification</color>
+Server is temporarily disabled
+We are actively working to restore back the online services
+Eta is 2 hours, thank you for your patience</text>
+    <imgUrl></imgUrl>
+    <link></link>
+</NewsEntry>
 <NewsEntry> <date>24.12.2026</date> <text><![CDATA[<color=yellow>Update 5.2.0</color> Features
 
 • Character customization overhaul — Wardrobe, accessories, contact lenses, earrings and rings restored; fabric, trim and print customization added with 218 fabric styles; tattoos, body proportions, pregnancy slider, new voices and localization restored. • Chat and social upgrades — Multiple group chats, group room access, emoji reactions and rebuilt emoji picker added; foreplay speed controls, reconnect indicator and photo upload validation added. • Consumables system — Food, drinks and sweets added at kiosks with wearable bags, carry-over between rooms, and rebalanced prices and hourly rewards. • World Editor upgrades — Composite objects, better teleport controls, weather and skybox exposure settings, fireworks, decorative improvements and updated assets added. • Camera and photo mode — First-person, third-person, free and movie cameras restored; new photo controls and camera presets added; legacy VR controls retired. • Graphics and audio settings — Expanded quality and frame-rate options, ambient occlusion, smoothing, hair display and water/reflection controls added; ocean, pools and weather restored; volume controls split and ambient sound enabled by default. • Room media player — New localized interface with improved seeking, playback sync, mute/disable controls and owner options. • Lovense controls — Moved to Settings with multi-toy support, device discovery, per-device controls, testing and optional diagnostics. • Launcher improvements — Interrupted downloads resume, failed transfers retry, Diagnostics and Player Files added, support reports improved, runtime checks added and display scaling improved. • Performance — Smoother rooms, chat, emoji search, wardrobe browsing and World Editor previews.
