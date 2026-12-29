@@ -1,9 +1,8 @@
 
 <NewsList>
-    
-    <NewsEntry>
-    <date>29.12.2026</date>
-    <text><![CDATA[<color=yellow>Important Notification</color>
+<NewsEntry>
+<date>29.12.2026</date>
+<text><![CDATA[<color=yellow>Important Notification</color>
 Server is temporarily disabled
 We are actively working to restore back the online services
 Eta is 2 hours, thank you for your patience</text>
